@@ -27,4 +27,4 @@ jared89@gmail.com · **Available for hire**
 Proof of Work - verified Results
 
 [https://github.com/jareth89-gif/Syndicate-Sovereign-Ai-Systems] 
-[abc-recipe-evolver](https://github.com/jareth89-gif/abc-recipe-evolver)` `- [Syndicate verification report](https://github.com/jareth89-gif/Syndicate-Sovereign-Ai-Systems/blob/main/docs/Syndicate_verification_report_WR140.pdf)`
+[abc-recipe-evolver](https://github.com/jareth89-gif/abc-recipe-evolver)` `- [Syndicate Verification Report](https://github.com/jareth89-gif/Syndicate-Sovereign-Ai-Systems/blob/main/docs/SYNDICATE_VERIFICATION_REPORT_WR140.pdf) (https://github.com/jareth89-gif/Syndicate-Sovereign-Ai-Systems/blob/main/docs/Syndicate_verification_report_WR140.pdf)`
