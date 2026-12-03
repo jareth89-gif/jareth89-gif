@@ -15,11 +15,13 @@ A self-organising team of AI models that research, write code, check each other'
 - **Advanced work:** a warp-synchronous kernel for NVIDIA Blackwell GPUs, parallel search on EPFL logic-synthesis benchmarks, and work on quotient difference set lifts
 - **Voice command centre:** talk to the whole team by voice, with one-speaker-at-a-time turn-taking, barge-in, approval gates and a shared live transcript
 
+
 ## ✅ Proof of Work: Verified Results
 
 - [Syndicate Sovereign AI Systems](https://github.com/jareth89-gif/Syndicate-Sovereign-Ai-Systems): the main Syndicate repository
+- [How the Syndicate works](https://github.com/jareth89-gif/Syndicate-Sovereign-Ai-Systems/blob/main/docs/ARCHITECTURE.md): architecture overview with diagram
 - [ABC Recipe Evolver](https://github.com/jareth89-gif/abc-recipe-evolver): EPFL logic-synthesis benchmark work
-- [Syndicate Verification Report](https://github.com/jareth89-gif/Syndicate-Sovereign-Ai-Systems/blob/main/docs/SYNDICATE_VERIFICATION_REPORT_WR140.pdf): independent verification of the results
+- [Syndicate Verification Report](https://github.com/jareth89-gif/Syndicate-Sovereign-Ai-Systems/blob/main/docs/SYNDICATE_VERIFICATION_REPORT_WR140.pdf): results with re-runnable verifier scripts and SHA-256 checksums
 
 ## 🛠️ Skills
 
