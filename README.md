@@ -24,7 +24,8 @@ Multi-agent orchestration · AI agent design · prompt engineering · GPU and cl
 
 jared89@gmail.com · **Available for hire**
 
-Proof of Work - verified Results
+## ✅ Proof of Work: Verified Results
 
-[https://github.com/jareth89-gif/Syndicate-Sovereign-Ai-Systems] 
-[abc-recipe-evolver](https://github.com/jareth89-gif/abc-recipe-evolver)` `- [Syndicate Verification Report](https://github.com/jareth89-gif/Syndicate-Sovereign-Ai-Systems/blob/main/docs/SYNDICATE_VERIFICATION_REPORT_WR140.pdf) (https://github.com/jareth89-gif/Syndicate-Sovereign-Ai-Systems/blob/main/docs/Syndicate_verification_report_WR140.pdf)`
+- [Syndicate Sovereign AI Systems](https://github.com/jareth89-gif/Syndicate-Sovereign-Ai-Systems): the main Syndicate repository
+- [ABC Recipe Evolver](https://github.com/jareth89-gif/abc-recipe-evolver): EPFL logic-synthesis benchmark work
+- [Syndicate Verification Report](https://github.com/jareth89-gif/Syndicate-Sovereign-Ai-Systems/blob/main/docs/SYNDICATE_VERIFICATION_REPORT_WR140.pdf): independent verification of the results
